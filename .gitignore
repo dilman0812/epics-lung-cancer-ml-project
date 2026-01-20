@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Data & models
+data/
+datasets/
+*.h5
+*.pt
+
+# OS
+.DS_Store

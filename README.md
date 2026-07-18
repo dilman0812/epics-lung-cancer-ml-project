@@ -105,17 +105,6 @@ The application was previously deployed on Hugging Face Spaces as part of academ
 
 ---
 
-## Team
-
-This project was developed collaboratively as part of the EPICS initiative:
-
-- Dilman  
-- Aditi  
-- Vairag  
-- Rachit  
-
----
-
 ## Disclaimer
 
 This project is intended strictly for educational and research purposes.  
